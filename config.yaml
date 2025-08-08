@@ -1,0 +1,3 @@
+database: "churn.db"
+table: "customers"
+source_csv: "data/telco_churn.csv"

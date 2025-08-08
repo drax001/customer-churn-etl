@@ -1,0 +1,4 @@
+pandas
+pyyaml
+sqlite3
+streamlit
